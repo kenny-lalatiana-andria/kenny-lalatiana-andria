@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Kenny Lalatiana ANDRIANTIAVINTSOA  
 
 🎓 Master's student at **AIMS Rwanda (African Institute for Mathematical Sciences)**  
-📊 Background in **Finance & Accounting (DTS)** and passionate about **Mathematics, Data Science, and Applied Research**  
+📊 Background in **Finance & Accounting (DTS)** and **Applied Mathematics (Bachelor's degree)**, passionate about **Mathematics and Data Science**  
 🌍 From **Madagascar**, currently exploring new horizons through studies and projects  
 
 ---
